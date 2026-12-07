@@ -1,14 +1,11 @@
-def threat_watcher(logs,threatlogs):
+def threat_watcher(logs, threatlogs):
     for log in logs:
-        ip=log.split(" ")
-        word=ip[-1]
-        if word in threatlogs:
-            r=print("[alert] Block ip : {word} ")
-            return r 
+        ip = log.split()[-1]
+
+        if ip in threatlogs:
+            print(f"[alert] Block IP: {ip}")
         else:
-            r=print("[Clean] safe ip : {word}")
-            return r        
-    
+            print(f"[Clean] Safe IP: {ip}")
 
 
 threat_feed = {"185.220.101.5", "45.33.32.156", "10.10.14.99"}
