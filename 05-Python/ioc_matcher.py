@@ -4,10 +4,7 @@ threat_intel = {
 }
 
 def matcher(logs,threat):
-    result={
-        "detected":{},
-        "clean":{}
-    }
+    
    
     for log in logs:
         indicator=log.split(" ")[-1]
@@ -25,3 +22,14 @@ traffic_logs = [
     "DNS query for c2-server.net",
     "Inbound connection from 192.168.1.50"
 ]
+
+result={
+        "detected":{},
+        "clean":{}
+    }
+
+
+print(" ============ IOC Report =================")
+print(f"[!] THREATS DETECTED  ({result['detected'].items}) ")
+
+print(f"[+] CLEAN TRAFFIC  ({result['clean'].items}) ")
