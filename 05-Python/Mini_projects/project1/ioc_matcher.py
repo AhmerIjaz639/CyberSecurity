@@ -30,6 +30,6 @@ result={
 
 
 print(" ============ IOC Report =================")
-print(f"[!] THREATS DETECTED  ({result['detected'].items}) ")
+print(f"[!] THREATS DETECTED  ({result['detected'].items})\n {result["detected"]} ")
 
 print(f"[+] CLEAN TRAFFIC  ({result['clean'].items}) ")
