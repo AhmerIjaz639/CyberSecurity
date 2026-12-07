@@ -9,7 +9,7 @@ def defect_brute(logs,threshold):
 
     print(failed_attempt)
     for ip,count in failed_attempt.items():
-        if count>=3:
+        if count>=threshold:
             print(f"[SOC ALERT] potential brute force from : {ip} Attempts {count}")          
             
 
