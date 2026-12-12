@@ -6,7 +6,7 @@
 
 ##  About Me
 
-Software Engineering student transitioning into cybersecurity.
+computer Science student transitioning into cybersecurity.
 Currently completing a 6-month intensive cybersecurity bootcamp
 covering offensive and defensive security.
 
